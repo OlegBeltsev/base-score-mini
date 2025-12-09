@@ -12,5 +12,13 @@
   "type": "commonjs",
   "dependencies": {
     "@farcaster/miniapp-sdk": "^0.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OlegBeltsev/base-score-mini.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OlegBeltsev/base-score-mini/issues"
+  },
+  "homepage": "https://github.com/OlegBeltsev/base-score-mini#readme"
 }
